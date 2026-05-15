@@ -25,9 +25,9 @@ switch(playerChoice) {
         window.location.reload()
 }
 
-// makes the messages using concatenation with the values from the prompts
-let playerMessage = playerName + ' you chose <span>' + playerChoice + '</span>!';
-let computerChoiceMessage = 'The computer chose <span>' + computerChoice + '</span>!';
+// makes the messages using input data and variables
+let playerMessage = playerName + ' you chose ' + playerChoice + '!';
+let computerMessage = 'The computer chose ' + computerChoice + '!';
 let winnerMessage = '';
 
 // tell the winner based on all 9 possible outcomes of the game
@@ -47,11 +47,10 @@ if (playerChoice === computerChoice) {
     winnerMessage = 'Computer Wins!!';
 }
 
-// Show the results on the page and in the console
-winnerMessage = '<span class="winnerMsg">' + winnerMessage + '</span>';
-let resultsHtml = playerMessage + '<br>' + computerChoiceMessage + '<br>' + winnerMessage;
+// show the results on the page and in the console
+let resultsHtml = playerMessage + '<br>' + computerMessage + '<br><span>' + winnerMessage + '</span>';
 document.getElementById('gameResult').innerHTML = resultsHtml;
 
 console.log(playerMessage);
-console.log(computerChoiceMessage);
+console.log(computerMessage);
 console.log(winnerMessage);

@@ -1,0 +1,26 @@
+main {
+    background-color: rgb(255, 242, 121);
+    flex: auto;
+    width: 30%;
+    padding: .5% 2%;
+    margin: 5% auto;
+    color: rgb(54, 33, 19);
+}
+h1 {
+    border-bottom: 3px solid rgb(54, 33, 19);
+    padding-bottom: 3%;
+}
+p {
+    margin: 0;
+    margin-bottom: 2%;
+    font-size: 1.2em;
+}
+span {
+    font-weight: bold;
+    text-decoration: underline;
+}
+.winnerMsg {
+    font-style: italic;
+    text-decoration: none;
+    font-size: 1.5em;
+}
